@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fin AI 对话</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-dot"></div>
+        <div>
+          <h1>Wealth Copilot</h1>
+          <p>理性 · 简洁 · 可解释</p>
+        </div>
+      </header>
+
+      <main class="chat-layout">
+        <section class="illustration-card">
+          <div class="paper"></div>
+          <div class="coin"></div>
+          <div class="trend"></div>
+          <div class="orb"></div>
+        </section>
+
+        <section class="chat-panel">
+          <div class="messages" id="messages">
+            <article class="bubble ai">
+              <p>你好，我是你的理财助手。可以先从「风险偏好评估」开始。</p>
+            </article>
+            <article class="bubble user">
+              <p>我想要一个月度现金流优化建议。</p>
+            </article>
+            <article class="bubble ai">
+              <p>已收到，我会按收入结构、固定支出、弹性支出三部分给你建议。</p>
+            </article>
+          </div>
+
+          <div class="quick-cards" id="quickCards">
+            <button class="quick-card">生成本周市场要点</button>
+            <button class="quick-card">评估我的资产配置</button>
+            <button class="quick-card">给我一个存款计划</button>
+            <button class="quick-card">解释今天净值波动</button>
+          </div>
+
+          <form class="input-area" id="chatForm">
+            <input id="chatInput" type="text" placeholder="请输入你的问题，例如：如何配置应急金？" />
+            <button type="submit">发送</button>
+          </form>
+        </section>
+      </main>
+
+      <nav class="bottom-tab">
+        <button class="tab active">对话</button>
+        <button class="tab">市场</button>
+        <button class="tab">资产</button>
+        <button class="tab">我的</button>
+      </nav>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
